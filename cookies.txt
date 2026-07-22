@@ -1,0 +1,13 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+tiktok.com	TRUE	/	FALSE	1999999999	_ttp	3GsFj0um9I9VDWkFIleKBEe2vzu
+analytics.tiktok.com	TRUE	/	FALSE	1999999999	SameSite	None
+rainhanativa.com.br	TRUE	/	FALSE	1999999999	localization	BR
+www.mercadopago.com	TRUE	/	FALSE	1999999999	_d2id	cdf1fe0a-d2ed-4dcc-8791-e414ae7c5c8c-n
+.mercadopago.com	TRUE	/	FALSE	1999999999	SameSite	None
+rainhanativa.com.br	TRUE	/	FALSE	1999999999	_shopify_essential	:AZ-LieoBAAEAK4b0RPNfDiMGVfSm7OXZa_OutvYjw_KR8MEIyHI4TBlzuc8vcTBam8ENO9DD09RYnC7iIyWiPeuVAtmfzDC6NEJcQ7i3sE9mofZ203LHBRRZKIk9rlyLmIJ-r4XYBTYmpLkCj3VO3U65J8MBZFPB4ULm6QqCNuwHIZBvUuoX1XZtSjyA-gqN4yFB6XmSEz2-7Db8KAQCL4ITFpj3yJvsUxJ0T6ZoNIGenIyY_w51LYhWXv64TvIIKjdcaVPKnLitLkkDiG-5PlGuGMyRZvvwmBoEDp55y3K898vxkv7rSgqxavJSGJCZlMtIXpun0l_6jbPg85UGZLF11hNlzbEcEK2PBrsB-6AD5uvjQyqYztnsXgD9VVLlELt07a_i4HhtRsq0y1bYafpi7-od5mn1UFHlJjA4oLwOdDPzuM3pjOsLuh3YTfFf7uigh_PAZxF3jdh3XPfNPPTSgYDzlAFvbGgVoDXnpETmnoYYk0UO2d5XEDlhsfLBz1A6NmOcLVdxX5d1YZnx-xht9atRitzXZyfoEMM_o0ahmgK8miz3mWqJzza9fpzvjYBNAePgH2W4sNAlB6gATVlRMT4dgomVN4-x69qXC68eQPJw3Ga-BLvGhnS_5LSEs9Nl:
+rainhanativa.com.br	TRUE	/	FALSE	1999999999	Priority	High
+rainhanativa.com.br	TRUE	/	FALSE	1999999999	cart	hWNEmjEDl3bgr6EvRzwF2G9r%3Fkey%3D98ad93d6ee019bceda046e819191b9d2
+rainhanativa.com.br	TRUE	/	FALSE	1999999999	cart_currency	BRL
+rainhanativa.com.br	TRUE	/	FALSE	1999999999	SameSite	Lax
+

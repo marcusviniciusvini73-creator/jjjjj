@@ -1,0 +1,32 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 22 Jul 2026 21:34:59 at https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento -O1 "C:\Users\Admin\Desktop\TK MG\https___rainhanativa.com.br_products_rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:36:54	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:54	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/GET (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/POST (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/Trident/ (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Bad Request" (400) at link https://rainhanativa.com.br/cart/add.js (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/review_widget.js (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/review-widget/main.js (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/69a4a4.myshopify.com (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/window.location.href (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/url (from https://rainhanativa.com.br/products/rimel-max-lashes-6d-2-em-1-com-serum-de-crescimento)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/t (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/e (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/schema.org/ (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/t.resolvedLink (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/o (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/n.dl (from https://connect.facebook.net/en_US/fbevents.js)
+21:36:55	Error: 	"Not Found" (404) at link https://rainhanativa.com.br/products/n.rl (from https://connect.facebook.net/en_US/fbevents.js)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 56 seconds : 154 links scanned, 132 files written (19229177 bytes overall) [18369692 bytes received at 158359 bytes/sec], 4125555 bytes transferred using HTTP compression in 83 files, ratio 25%, 7.1 requests per connection
+(21 errors, 0 warnings, 0 messages)
